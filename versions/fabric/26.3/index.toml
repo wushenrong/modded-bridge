@@ -80,6 +80,10 @@ file = "mods/almanac.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/amecs.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/animaticarefabricated.pw.toml"
 metafile = true
 
@@ -133,6 +137,10 @@ metafile = true
 
 [[files]]
 file = "mods/betterf3.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/bow-infinity-fix.pw.toml"
 metafile = true
 
 [[files]]
@@ -220,11 +228,15 @@ file = "mods/dynamic-fps.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/e4all.pw.toml"
+file = "mods/e4mc.pw.toml"
 metafile = true
 
 [[files]]
 file = "mods/ears.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/emoji-type.pw.toml"
 metafile = true
 
 [[files]]
@@ -265,6 +277,10 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/fabrishot.pw.toml"
 metafile = true
 
 [[files]]
@@ -336,11 +352,19 @@ file = "mods/jei.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/jump-over-fences.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/just-enough-professions-jep.pw.toml"
 metafile = true
 
 [[files]]
 file = "mods/just-enough-resources-jer.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/justenoughbreeding.pw.toml"
 metafile = true
 
 [[files]]
@@ -529,6 +553,10 @@ metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/squat-grow.pw.toml"
 metafile = true
 
 [[files]]

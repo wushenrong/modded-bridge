@@ -1,16 +1,16 @@
 name = "Bendable Cuboids"
-filename = "BendableCuboidsMerged-2.1.0+mc.26.3.jar"
+filename = "BendableCuboidsMerged-2.2.0+mc.26.x.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OI3FlFon/versions/DbUl93Sa/BendableCuboidsMerged-2.1.0%2Bmc.26.3.jar"
+url = "https://cdn.modrinth.com/data/OI3FlFon/versions/GtmiJt0O/BendableCuboidsMerged-2.2.0%2Bmc.26.x.jar"
 hash-format = "sha512"
-hash = "59428a7e216b0b0fef73e09d8859a608386643309470917f11b6a806295ee9d697adf81fae50d7f5543a6587e923915c2e472c1443f26a3588a127210a309616"
+hash = "e591e7d6ae426cd0df2635f8bb4f820d06825d8354cb5e2d3447ade348d07e8aa47db1abad8e6818ac16ca8833e601c5d3b3b9bcbfdbd5a0b84ed370824063ad"
 
 [update]
 [update.modrinth]
 mod-id = "OI3FlFon"
-version = "DbUl93Sa"
+version = "GtmiJt0O"
 
 [option]
 optional = true

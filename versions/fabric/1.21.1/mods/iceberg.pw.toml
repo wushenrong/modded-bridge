@@ -1,16 +1,16 @@
 name = "Iceberg"
-filename = "Iceberg-1.21.1-fabric-1.3.2.jar"
+filename = "Iceberg-1.21.1-fabric-1.3.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/5faXoLqX/versions/7ITFAyW8/Iceberg-1.21.1-fabric-1.3.2.jar"
+url = "https://cdn.modrinth.com/data/5faXoLqX/versions/MCZ22wpI/Iceberg-1.21.1-fabric-1.3.3.jar"
 hash-format = "sha512"
-hash = "d781cf25ac6a630477b7b8a016d9762655aff877f39a601ff6d7f44062534a47831ff0d58adcb94d776cbb1b9077993ff29b7a804714892e4e13da0278213684"
+hash = "711e7d5521d06b9ec655789fb50b5045f915c4b854162073b652cf3178af962831fb628e998a29441bbcf207311e247f8d3c7ff21106aabb45f8455b795bff3a"
 
 [update]
 [update.modrinth]
 mod-id = "5faXoLqX"
-version = "7ITFAyW8"
+version = "MCZ22wpI"
 
 [option]
 optional = true

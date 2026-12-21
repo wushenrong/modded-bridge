@@ -1,0 +1,13 @@
+name = "Amecs"
+filename = "amecs-bundle-1.6.7+mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/rcLriA4v/versions/QzbwXUBS/amecs-bundle-1.6.7%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "fae623c1feeb785432ac6803f851c080e0a4728edf553abe243685986c732669d6ca5fe7ee95b9895db78ac4aa5ede5e7a9324e1ece85331e65f84fae8d738b3"
+
+[update]
+[update.modrinth]
+mod-id = "rcLriA4v"
+version = "QzbwXUBS"

@@ -211,6 +211,10 @@ file = "mods/cubes-without-borders.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/cull-fewer-leaves.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/cut-through.pw.toml"
 metafile = true
 
@@ -231,7 +235,7 @@ file = "mods/dynamic-fps.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/e4all.pw.toml"
+file = "mods/e4mc.pw.toml"
 metafile = true
 
 [[files]]

@@ -7,6 +7,52 @@ and this project adheres to [Calendar Versioning](https://calver.org/).
 Versions before 26.1 adheres to a loose version of
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [26.5] - 2026-12-20
+
+Maintenance update, changes from Additive version 26.6.0 has already been added.
+Adds support for Minecraft version 26.4 but expect missing mods and features:
+
+Missing mods on 26.4:
+
+-   Optional Mods
+    - Jump Over Fences
+
+Missing mods 26.2 or later:
+
+-   Default Mods
+    - Tag Tooltips
+    - Tag Translations for JEI
+
+Missing mods on 26.1.2 or later:
+
+-   Default Mods
+    - Fix Keyboard on Linux
+    - FlickerFix
+
+Missing mods on 1.21.11:
+
+-   Default Mods
+    - Adaptive Tooltips or ToolTipsFix
+
+### Added
+
+- Cull Fewer Leaves for version 1.21.1
+- Just Enough Breeding for versions 26.2 and 26.3
+- Amces for versions 26.3 and later
+- Cubes Without Borders for versions 26.3 and later
+- Bow Infinity Fix for versions 26.3 and later
+- Emoji Type for versions 26.3 and later
+- Jump Over Fences for version 26.3
+- Squat Grow for versions 26.3 or later
+
+### Changed
+
+- Update mods to their latest version.
+- Swap ReFabrishot back to Fabrishot for versions 26.2 and 26.3.
+- Swap e4all back to e4mc.
+
+### Removed
+
 ## [26.4] - 2026-10-09
 
 Fast track changes from Additive versions from 26.4.3 to 26.5.1. Re-adds back

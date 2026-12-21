@@ -1,13 +1,13 @@
 name = "Inventory Essentials"
-filename = "inventoryessentials-fabric-26.1.2-26.1.2.7.jar"
+filename = "inventoryessentials-fabric-26.1.2-26.1.2.8.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Boon8xwi/versions/NEHrL9wa/inventoryessentials-fabric-26.1.2-26.1.2.7.jar"
+url = "https://cdn.modrinth.com/data/Boon8xwi/versions/kyosQKRl/inventoryessentials-fabric-26.1.2-26.1.2.8.jar"
 hash-format = "sha512"
-hash = "762f465e9728d967bc460bd78a4ce22809ba9c4b8f6f9b0d6ff4e61565662302de5a754297db5ea28f8c334c565259fe71f12935877b5847a1182c98e2a46565"
+hash = "1874f6a9855793db9bd4e2685ec56d476cd359a05108f2f6c718b2e89e0863fb093809799da1f8026cb0dbcd71fa5b550710bc57255a366dbf984c54195308c9"
 
 [update]
 [update.modrinth]
 mod-id = "Boon8xwi"
-version = "NEHrL9wa"
+version = "kyosQKRl"

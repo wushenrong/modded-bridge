@@ -1,16 +1,16 @@
 name = "Trade Cycling"
-filename = "trade-cycling-fabric-1.21.11-1.0.22.jar"
+filename = "trade-cycling-fabric-1.21.11-1.0.23.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/qpPoAL6m/versions/xcifg48W/trade-cycling-fabric-1.21.11-1.0.22.jar"
+url = "https://cdn.modrinth.com/data/qpPoAL6m/versions/PTZrdjTZ/trade-cycling-fabric-1.21.11-1.0.23.jar"
 hash-format = "sha512"
-hash = "d085918ae4bbb84e6d56ef8cb3702bd546b9809ad6185907fcb6861406f14bc70d3949e863ba52bda71dd8829f76b75b42e016d9d412daca316d6d1a5e979933"
+hash = "5cd812c3ff91f72c877affeee780d8dbb802901f8d73c9310768a49e164f7efbe3166c93e3f3c51a14554b297025aa4882747154e087c3f17bbdbdf5f918a1b0"
 
 [update]
 [update.modrinth]
 mod-id = "qpPoAL6m"
-version = "xcifg48W"
+version = "PTZrdjTZ"
 
 [option]
 optional = true

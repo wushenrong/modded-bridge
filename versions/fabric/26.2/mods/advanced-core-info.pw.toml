@@ -1,13 +1,13 @@
 name = "Advanced Core Info (ACI)"
-filename = "AdvancedCoreInfo-fabric-26.2-1.4.0.jar"
+filename = "AdvancedCoreInfo-fabric-26.2-1.7.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/BaR4ijFC/versions/tE1XYSCw/AdvancedCoreInfo-fabric-26.2-1.4.0.jar"
+url = "https://cdn.modrinth.com/data/BaR4ijFC/versions/9q82Y9lu/AdvancedCoreInfo-fabric-26.2-1.7.0.jar"
 hash-format = "sha512"
-hash = "e4fc142c1c82a1a298788146737d2d042336e28bbcfca25d1ee9e257ca0c80819609e5aebf3fb7de6d7579ba73d23ede6669afb2f05f2f58219ab5d6b76306de"
+hash = "9f64757f703ab66ecac56e1ce3ff0fc1cd161c434eb3faa41d6ba4b6daa527e0f76ca88770d893acf0a26a81a401ee693c7762c36e7f4164a0db302fd89ae53a"
 
 [update]
 [update.modrinth]
 mod-id = "BaR4ijFC"
-version = "tE1XYSCw"
+version = "9q82Y9lu"

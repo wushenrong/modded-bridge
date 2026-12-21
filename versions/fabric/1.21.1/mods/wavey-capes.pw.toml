@@ -1,16 +1,16 @@
 name = "Wavey Capes"
-filename = "waveycapes-fabric-1.11.2-mc1.21.1.jar"
+filename = "waveycapes-fabric-1.11.4-mc1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/kYuIpRLv/versions/jZeY6GAm/waveycapes-fabric-1.11.2-mc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/kYuIpRLv/versions/lun81u7v/waveycapes-fabric-1.11.4-mc1.21.1.jar"
 hash-format = "sha512"
-hash = "fb40dbad0f721b1314a0085d0277d7ec6e19f9d9c0f1eaa4c24bc80d2cebb933a5506993acb0381577c3aafec558df51cfea4f3260c016183e378b8770dfbd3f"
+hash = "01158268741f30aca107df94990f22394f1e7751a73e08549ee7d37e9969a9994bcc518f05c456ba3006990e7b389de80e3fd56698d8721807d666983ef8dfbf"
 
 [update]
 [update.modrinth]
 mod-id = "kYuIpRLv"
-version = "jZeY6GAm"
+version = "lun81u7v"
 
 [option]
 optional = true

@@ -232,7 +232,7 @@ file = "mods/dynamic-fps.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/e4all.pw.toml"
+file = "mods/e4mc.pw.toml"
 metafile = true
 
 [[files]]
@@ -281,6 +281,10 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/fabrishot.pw.toml"
 metafile = true
 
 [[files]]
@@ -361,6 +365,10 @@ metafile = true
 
 [[files]]
 file = "mods/just-enough-resources-jer.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/justenoughbreeding.pw.toml"
 metafile = true
 
 [[files]]
@@ -493,10 +501,6 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/refabrishot.pw.toml"
 metafile = true
 
 [[files]]

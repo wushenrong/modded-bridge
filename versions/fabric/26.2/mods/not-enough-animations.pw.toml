@@ -1,16 +1,16 @@
 name = "Not Enough Animations"
-filename = "notenoughanimations-fabric-1.12.5-mc26.2.jar"
+filename = "notenoughanimations-fabric-1.12.8-mc26.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/MPCX6s5C/versions/ocinaOmO/notenoughanimations-fabric-1.12.5-mc26.2.jar"
+url = "https://cdn.modrinth.com/data/MPCX6s5C/versions/T7CsTERH/notenoughanimations-fabric-1.12.8-mc26.2.jar"
 hash-format = "sha512"
-hash = "9f15eddd257f0ee892fc761fbe416fe513dd53a31857a5cafccb28d92ed9598c4a999d11200fdc2d36e8baaa5ccf5e3665081a72289e11471a0c52800735fa30"
+hash = "228bb57b93c7e6575ad1814413d04a33e476608f5aacf55de7e861b4fd8e65cb6e165912b820e3e1257326bdaa0ee959fceef1f95347df6f4e052c1821402956"
 
 [update]
 [update.modrinth]
 mod-id = "MPCX6s5C"
-version = "ocinaOmO"
+version = "T7CsTERH"
 
 [option]
 optional = true

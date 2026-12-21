@@ -90,11 +90,7 @@ Useful utilities when playing or customizing Minecraft.
 -   [Controlify](https://modrinth.com/project/DOUdJVEm)
 -   [Controlling](https://modrinth.com/project/xv94TkTM)
 -   [Cubes Without Borders](https://modrinth.com/project/ETlrkaYF)
--   [ReFabrishot](https://modrinth.com/project/Foy1wcA4)
-
-    Versions 26.1 and older uses
-    [Fabrishot](https://modrinth.com/project/3qsfQtE9).
-
+-   [Fabrishot](https://modrinth.com/project/3qsfQtE9).
 -   [Lighty](https://modrinth.com/project/yjvKidNM)
 -   [NBT Autocomplete](https://modrinth.com/project/UR0ocuEt)
 -   [Reese's Sodium Options](https://modrinth.com/project/Bh37bMuy)
@@ -230,7 +226,7 @@ Mods that are useful when playing with other people.
 
     Requires [UniLib](https://modrinth.com/project/nT86WUER).
 
--   [e4all](https://modrinth.com/project/fB1gJLGX)
+-   [e4mc](https://modrinth.com/project/qANg5Jrr)
 -   [Emoji Type](https://modrinth.com/project/q7vRRpxU)
 -   [Flashback](https://modrinth.com/project/4das1Fjq)
 -   [No Chat Reports](https://modrinth.com/project/qQyHxfxd)[^1]
