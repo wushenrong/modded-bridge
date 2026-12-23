@@ -7,6 +7,20 @@ and this project adheres to [Calendar Versioning](https://calver.org/).
 Versions before 26.1 adheres to a loose version of
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Unreleased
+
+Adds support for Minecraft version 26.4.X, but expect missing mods and features.
+
+Removes support for Minecraft version 26.2 due to JEI not supporting Minecraft
+26.2 anymore with missing fixes that allow compatibility with the latest
+versions of Amces.
+
+### Added
+
+### Removed
+
+- Support for Minecraft version 26.2.
+
 ## [26.5] - 2026-12-20
 
 Maintenance update, changes from Additive version 26.6.0 to 26.7.0 has already

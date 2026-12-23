@@ -1,4 +1,0 @@
-simulationDistance:8
-resourcePacks:["vanilla","fabric","file/SodiumTranslations.zip","file/ChatReportingHelper.zip","continuity:glass_pane_culling_fix","continuity:default"]
-advancedItemTooltips:true
-telemetryOptInExtra:false
