@@ -1,0 +1,16 @@
+name = "Carry Me"
+filename = "carryme-fabric-26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TqKRgEs9/versions/80LILKZT/carryme-fabric-26.3.jar"
+hash-format = "sha512"
+hash = "ede86b3bcc85ae88fada57c0a671920a56fb1149442718abfc867c5a22d1b471cd9361c17ddcfc938a62275ff5988681f50d647d6b26fac5242cf22a56bee363"
+
+[update]
+[update.modrinth]
+mod-id = "TqKRgEs9"
+version = "80LILKZT"
+
+[option]
+optional = true

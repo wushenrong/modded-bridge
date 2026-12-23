@@ -1,0 +1,13 @@
+name = "Just Enough Effect Descriptions (JEED)"
+filename = "jeed-1.21-2.3.6-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/EO27GKs1/versions/CUmiWhvK/jeed-1.21-2.3.6-fabric.jar"
+hash-format = "sha512"
+hash = "903fc27c13371a52460919a497ad0bf3e11e4682420335edd49d02dd495d7621032478e39702a7c43ebdea58575500a900b09f8fe827b68d19d46e7d8bae5b4c"
+
+[update]
+[update.modrinth]
+mod-id = "EO27GKs1"
+version = "CUmiWhvK"

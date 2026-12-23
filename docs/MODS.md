@@ -66,6 +66,7 @@ Mods that you expect from modded Minecraft.
 -   [Let Me Despawn](https://modrinth.com/project/vE2FN5qn)
 -   [Jade](https://modrinth.com/project/nvQzSEkH)
 -   [Just Enough Breeding](https://modrinth.com/project/9Pk89J3g)
+-   [Just Enough Effect Descriptions]
 -   [Just Enough Items](https://modrinth.com/project/u6dRKJwZ)
 -   [Just Enough Professions](https://modrinth.com/project/kB56GtWA)
 -   [Just Enough Resources](https://modrinth.com/project/uEfK2CXF)
@@ -86,6 +87,7 @@ Useful utilities when playing or customizing Minecraft.
 -   [Better Advancements](https://modrinth.com/project/Q2OqKxDG)
 -   [Better Statistics Screen](https://modrinth.com/project/n6PXGAoM)
 -   [BetterF3](https://modrinth.com/project/8shC1gFX)
+-   [Build Guide](https://modrinth.com/project/XwBDibES)
 -   [CalcMod](https://modrinth.com/project/XoHTb2Ap)
 -   [Controlify](https://modrinth.com/project/DOUdJVEm)
 -   [Controlling](https://modrinth.com/project/xv94TkTM)
@@ -127,6 +129,11 @@ Mods that can be considered a major gameplay change.
 
 -   [Bow Infinity Fix](https://modrinth.com/project/BFENfScW)
 -   [Bridging Mod](https://modrinth.com/project/lO3s8hjs)
+-   [Carry On](https://modrinth.com/project/joEfVgkn)
+
+    [Carry On Extended](https://modrinth.com/project/JbqjOoQj) as an addon to
+    Carry On.
+
 -   [Crops Love Rain](https://modrinth.com/project/cRci7UZp)
 -   [Cut Through](https://modrinth.com/project/Dk6su9JN)
 -   [I'm Fast](https://modrinth.com/project/PaUMOeP0)
@@ -161,6 +168,8 @@ replace Optifine.
 
     Requires [Iceberg](https://modrinth.com/project/5faXoLqX).[^1]
 
+-   [Ambient Environment](https://modrinth.com/project/DyTvM1dv)
+
 -   [Animatica Refabricated](https://modrinth.com/project/xEyZuswh)
 
     Version 1.21.1 uses [Animatica](https://modrinth.com/project/PRN43VSY).
@@ -192,6 +201,7 @@ replace Optifine.
 
     Requires [Not Enough Animations](https://modrinth.com/project/MPCX6s5C).
 
+-   [Item Highlighter](https://modrinth.com/project/cVNW5lr6)
 -   [Iris](https://modrinth.com/project/YL57xq9U)
 -   [LambdaBetterGrass](https://modrinth.com/project/2Uev7LdA)
 -   [LambDynamicLights](https://modrinth.com/project/yBW8D80W)
@@ -221,6 +231,10 @@ replace Optifine.
 Mods that are useful when playing with other people.
 
 -   [Fast Server Pings](https://modrinth.com/project/5eVpQJSP)
+-   [Carry Me](https://modrinth.com/project/TqKRgEs9)
+
+    Requires [Carry On](https://modrinth.com/project/joEfVgkn).
+
 -   [Chat Heads](https://modrinth.com/project/Wb5oqrBJ)
 -   [Chat Patches](https://modrinth.com/project/MOqt4Z5n)
 -   [CraftPresence](https://modrinth.com/project/DFqQfIBR)

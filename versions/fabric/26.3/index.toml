@@ -80,6 +80,10 @@ file = "mods/almanac.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/ambient-environment.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/amecs.pw.toml"
 metafile = true
 
@@ -148,6 +152,10 @@ file = "mods/bridging-mod.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/build-guide.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/c2me-fabric.pw.toml"
 metafile = true
 
@@ -157,6 +165,18 @@ metafile = true
 
 [[files]]
 file = "mods/cape-provider.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/carry-me.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/carry-on-extend.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/carry-on.pw.toml"
 metafile = true
 
 [[files]]
@@ -328,6 +348,10 @@ file = "mods/iris.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/item-highlighter.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/ixeris.pw.toml"
 metafile = true
 
@@ -345,6 +369,10 @@ metafile = true
 
 [[files]]
 file = "mods/jump-over-fences.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-effect-descriptions-jeed.pw.toml"
 metafile = true
 
 [[files]]

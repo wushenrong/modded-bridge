@@ -1,0 +1,13 @@
+name = "Build Guide"
+filename = "BuildGuide-1.21.11-0.4.9.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XwBDibES/versions/9wcO0ift/BuildGuide-1.21.11-0.4.9.jar"
+hash-format = "sha512"
+hash = "45252d8783de1add50b6e2a1c5e98b5da157003634118218e2cf3fe01c076eb9d6e1696aceaef44cecf609f37f002b15bdd87d648071d78ac911b1e8c1fc3e1d"
+
+[update]
+[update.modrinth]
+mod-id = "XwBDibES"
+version = "9wcO0ift"

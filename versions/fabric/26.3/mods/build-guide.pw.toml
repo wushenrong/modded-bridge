@@ -1,0 +1,13 @@
+name = "Build Guide"
+filename = "BuildGuide-26.3-0.4.9.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XwBDibES/versions/ldMWJWnb/BuildGuide-26.3-0.4.9.jar"
+hash-format = "sha512"
+hash = "ddf68c8791f2878421b2fc3f27f620d71082d8a3c8744a1fc6b36c8a485af70d36ce758268c3b5fcaab34bc6858edce1cf48d284fb9ecd25ad6288499f8f1799"
+
+[update]
+[update.modrinth]
+mod-id = "XwBDibES"
+version = "ldMWJWnb"

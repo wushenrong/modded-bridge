@@ -1,0 +1,16 @@
+name = "Carry On Extend"
+filename = "carryonextend-architectury-fabric-26.1.2-1.5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JbqjOoQj/versions/OiknK7ez/carryonextend-architectury-fabric-26.1.2-1.5.1.jar"
+hash-format = "sha512"
+hash = "0ba26d124d892e7ba5612ff1c6779260b0f4932493bda006fac4d6e0f24c86a54ad4d3c1fe20c3b40ba398098bc3ceb7151d949c4aa98a19f5295fe535fb2322"
+
+[update]
+[update.modrinth]
+mod-id = "JbqjOoQj"
+version = "OiknK7ez"
+
+[option]
+optional = true

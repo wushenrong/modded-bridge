@@ -15,7 +15,37 @@ Removes support for Minecraft version 26.2 due to JEI not supporting Minecraft
 26.2 anymore with missing fixes that allow compatibility with the latest
 versions of Amces.
 
+### Missing Mods
+
+#### Versions 26.3 or later
+
+-   Default Mods
+    - Just Enough Effect Descriptions
+    - Tag Tooltips
+    - Tag Translations for JEI
+-   Optional Mods
+    - Carry On Extend
+
+#### Versions 26.1.2 or later
+
+-   Default Mods
+    - Fix Keyboard on Linux
+    - FlickerFix
+
+#### Version 1.21.11
+
+-   Default Mods
+    - Adaptive Tooltips or ToolTipsFix
+
 ### Added
+
+- Ambient Environment
+- Build Guide
+- Carry Me
+- Carry On
+- Carry On Extend
+- Item Highlighter
+- Just Enough Effect Descriptions
 
 ### Removed
 
@@ -55,13 +85,13 @@ with the latest versions of Amces.
 ### Added
 
 - MezzConfig and MezzConfigGUI
-- Cull Fewer Leaves for version 1.21.1
-- Just Enough Breeding for versions 26.2 and 26.3
 - Amces for version 26.3
-- Cubes Without Borders for version
 - Bow Infinity Fix for version 26.3
+- Cubes Without Borders for version
+- Cull Fewer Leaves for version 1.21.1
 - Emoji Type for version 26.3
 - Jump Over Fences for version 26.3
+- Just Enough Breeding for versions 26.2 and 26.3
 - Squat Grow for version 26.3
 - ZConfig that was missing for version 1.21.11
 

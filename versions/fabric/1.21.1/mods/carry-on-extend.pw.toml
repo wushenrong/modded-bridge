@@ -1,0 +1,16 @@
+name = "Carry On Extend"
+filename = "CarryOnExtend-Architectury-fabric-1.5.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JbqjOoQj/versions/BcnjlQ7J/CarryOnExtend-Architectury-fabric-1.5.2.jar"
+hash-format = "sha512"
+hash = "fb2cf4758aa933e683bd1dd5f2df0bc5f01a9cbd296ef863295192def38232e37aeac4eda713400f5964c13c997a8ab9e19f3b586a1f218e6eef71171ea4f20c"
+
+[update]
+[update.modrinth]
+mod-id = "JbqjOoQj"
+version = "BcnjlQ7J"
+
+[option]
+optional = true
