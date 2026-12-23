@@ -1,0 +1,13 @@
+name = "MezzConfigGUI"
+filename = "mezz_config_gui-1.21.11-fabric-mc1.21.11-0.7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BOHUKqOz/versions/WSOIWDoc/mezz_config_gui-1.21.11-fabric-mc1.21.11-0.7.1.jar"
+hash-format = "sha512"
+hash = "f7da5836bd69ba9575b75caf5cd8323bbbadf27db16c30cae24132a2cea4c9e6b42381a657ae1629200f8ea0ea30d7c9bada2125d11a26a10cb2b6dd41715750"
+
+[update]
+[update.modrinth]
+mod-id = "BOHUKqOz"
+version = "WSOIWDoc"

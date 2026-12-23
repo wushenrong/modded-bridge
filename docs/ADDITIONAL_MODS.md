@@ -1,9 +1,14 @@
 # Additional Mods to Consider
 
-Lists of mods that I left out of the pack. See
+Lists of mods that I left out or was previous in the pack. See
 [Supplemental Bridge](https://modrinth.com/collection/OnwfTAei) for some of the
 mods listed below. It also includes some resource packs and shaders that I
 liked.
+
+## Distant Horizons
+
+[Distant Horizons](https://modrinth.com/project/uCdwusMi) can increase render
+distances, however it is also very unstable.
 
 ## Vein Miners
 
@@ -42,6 +47,7 @@ supports Fabric.
 
 Recommendations:
 
+- [Graveless](https://modrinth.com/project/1xX7Y3No)
 - [Gravestones](https://modrinth.com/project/Heh3BbSv)
 - [Very Simple Gravestones](https://modrinth.com/project/t59QoiU6)
 
@@ -56,3 +62,10 @@ Recommendations:
 -   [Just Enough Backups](https://modrinth.com/project/ctV8T1ZK)
 -   [Fast Backups](https://modrinth.com/project/ZHKrK8Rp) (Git is not a backup
     utility but sure)
+
+## In-Game Recording
+
+Record gameplay in-game, best for content creators. Left out due to their size.
+
+- [ReplayMod](https://modrinth.com/project/Nv2fQJo5)
+- [Flashback](https://modrinth.com/project/4das1Fjq)

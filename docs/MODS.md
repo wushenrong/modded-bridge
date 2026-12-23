@@ -92,6 +92,8 @@ Useful utilities when playing or customizing Minecraft.
 -   [Cubes Without Borders](https://modrinth.com/project/ETlrkaYF)
 -   [Fabrishot](https://modrinth.com/project/3qsfQtE9).
 -   [Lighty](https://modrinth.com/project/yjvKidNM)
+-   [MezzConfigGUI](https://modrinth.com/project/BOHUKqOz)
+-   [Mod Menu](https://modrinth.com/project/mOgUt4GM)
 -   [NBT Autocomplete](https://modrinth.com/project/UR0ocuEt)
 -   [Reese's Sodium Options](https://modrinth.com/project/Bh37bMuy)
 -   [RenderScale](https://modrinth.com/project/Va8PJBFX)
@@ -170,7 +172,6 @@ replace Optifine.
 -   [Armor Poser](https://modrinth.com/project/PFwYNrHb)[^1]
 -   [Cape Provider](https://modrinth.com/project/orXAsira)
 -   [Continuity](https://modrinth.com/project/1IjD5062)
--   [Distant Horizons](https://modrinth.com/project/uCdwusMi)[^1]
 -   [Ears](https://modrinth.com/project/mfzaZK3Z)
 -   [EmoteCraft](https://modrinth.com/project/pZ2wrerK)[^1]
 
@@ -228,7 +229,6 @@ Mods that are useful when playing with other people.
 
 -   [e4mc](https://modrinth.com/project/qANg5Jrr)
 -   [Emoji Type](https://modrinth.com/project/q7vRRpxU)
--   [Flashback](https://modrinth.com/project/4das1Fjq)
 -   [No Chat Reports](https://modrinth.com/project/qQyHxfxd)[^1]
 -   [No Chat Restrictions](https://modrinth.com/project/z440MEwJ)
 -   [Simple Voice Chat](https://modrinth.com/project/9eGKb6K1)[^1]

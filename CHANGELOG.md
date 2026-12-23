@@ -9,49 +9,60 @@ Versions before 26.1 adheres to a loose version of
 
 ## [26.5] - 2026-12-20
 
-Maintenance update, changes from Additive version 26.6.0 has already been added.
-Adds support for Minecraft version 26.4 but expect missing mods and features:
+Maintenance update, changes from Additive version 26.6.0 to 26.7.0 has already
+been added. Minecraft version 26.4.X will be pushed backed to the next release
+to keep maintenance cost low.
 
-Missing mods on 26.4:
+### Minecraft Version 26.2 Deprecation Warning
 
--   Optional Mods
-    - Jump Over Fences
+Minecraft version 26.2 will be dropped in the next release due to JEI not
+supporting Minecraft 26.2 anymore with missing fixes that allow compatibility
+with the latest versions of Amces.
 
-Missing mods 26.2 or later:
+### Missing Mods
+
+#### Versions 26.2 or later
 
 -   Default Mods
     - Tag Tooltips
     - Tag Translations for JEI
 
-Missing mods on 26.1.2 or later:
+#### Versions 26.1.2 or later
 
 -   Default Mods
     - Fix Keyboard on Linux
     - FlickerFix
 
-Missing mods on 1.21.11:
+#### Version 1.21.11
 
 -   Default Mods
     - Adaptive Tooltips or ToolTipsFix
 
 ### Added
 
+- MezzConfig and MezzConfigGUI
 - Cull Fewer Leaves for version 1.21.1
 - Just Enough Breeding for versions 26.2 and 26.3
-- Amces for versions 26.3 and later
-- Cubes Without Borders for versions 26.3 and later
-- Bow Infinity Fix for versions 26.3 and later
-- Emoji Type for versions 26.3 and later
+- Amces for version 26.3
+- Cubes Without Borders for version
+- Bow Infinity Fix for version 26.3
+- Emoji Type for version 26.3
 - Jump Over Fences for version 26.3
-- Squat Grow for versions 26.3 or later
+- Squat Grow for version 26.3
+- ZConfig that was missing for version 1.21.11
 
 ### Changed
 
-- Update mods to their latest version.
+- Update most mods to their latest version.
+- Mark No Chat Restrictions as optional.
+- Fix file path to Chat Reporting Helper resource pack.
 - Swap ReFabrishot back to Fabrishot for versions 26.2 and 26.3.
 - Swap e4all back to e4mc.
 
-### Removed
+### Remove
+
+- Distant Horizons again.
+- Flashback again.
 
 ## [26.4] - 2026-10-09
 

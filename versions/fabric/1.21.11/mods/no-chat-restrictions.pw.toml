@@ -11,3 +11,6 @@ hash = "2c5114031fc179540d3951e5bcfdd8bb10ff637a540e0f12e1315637ce3533ae62d3e76d
 [update.modrinth]
 mod-id = "z440MEwJ"
 version = "A0HrukxP"
+
+[option]
+optional = true

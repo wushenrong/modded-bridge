@@ -1,13 +1,14 @@
 name = "Amecs"
-filename = "amecs-bundle-1.6.7+mc1.21.9.jar"
+filename = "amecs-bundle-1.6.3+mc1.21.9.jar"
 side = "client"
+pin = true
 
 [download]
-url = "https://cdn.modrinth.com/data/rcLriA4v/versions/Cvf75At1/amecs-bundle-1.6.7%2Bmc1.21.9.jar"
+url = "https://cdn.modrinth.com/data/rcLriA4v/versions/kYMaHnSI/amecs-bundle-1.6.3%2Bmc1.21.9.jar"
 hash-format = "sha512"
-hash = "bdae10a532409f0ad83e6f19dce44edfd73e3882ffe3140db49025b95bef11d154b65306392a085d28439e8f018d5871307ba74ae637a9f493107af598054dd8"
+hash = "3df612e540d04058a58dd2646894045d5d9c66b8d4f87b444e746b28c34c657ccdadd22f5a09ac42dba7d50bfee263892aa2d15a2e925de16c2cdfc26dc3fa18"
 
 [update]
 [update.modrinth]
 mod-id = "rcLriA4v"
-version = "Cvf75At1"
+version = "kYMaHnSI"

@@ -1,6 +1,7 @@
 name = "Better Block Entities"
 filename = "bbe-fabric-1.4.0+mc26.2.jar"
 side = "client"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/ONZm0H7Y/versions/5ybAUsJb/bbe-fabric-1.4.0%2Bmc26.2.jar"

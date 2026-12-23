@@ -1,6 +1,6 @@
 name = "Modded Bridge"
 author = "Samuel Wu"
-version = "26.4+mc26.2"
+version = "26.5+mc26.2"
 pack-format = "packwiz:1.1.0"
 
 [index]

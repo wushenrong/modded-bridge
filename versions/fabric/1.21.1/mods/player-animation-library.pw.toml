@@ -1,16 +1,16 @@
 name = "Player Animation Library"
-filename = "PlayerAnimationLibFabric-1.1.6+mc.1.21.1.jar"
+filename = "PlayerAnimationLibFabric-1.1.7+mc.1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ha1mEyJS/versions/tDcfU8FO/PlayerAnimationLibFabric-1.1.6%2Bmc.1.21.1.jar"
+url = "https://cdn.modrinth.com/data/ha1mEyJS/versions/J4pRCc2n/PlayerAnimationLibFabric-1.1.7%2Bmc.1.21.1.jar"
 hash-format = "sha512"
-hash = "621dd4113fe1b9abdd128070c8129e50e3cd4628b293892869e6d4ff0fa50f3e1a107386970cb36dcba77007867e389111e3408a915bcb3d45a6a13b3a7af260"
+hash = "e41e6ceba91165f2efa80908ab659e7f5db3d21b34296bc165bc9f7ce8de3f60fa73b3a8f8345cd5d959b34c3120ede47c6ef011be9d05568ac7760b1a5c0b9d"
 
 [update]
 [update.modrinth]
 mod-id = "ha1mEyJS"
-version = "tDcfU8FO"
+version = "J4pRCc2n"
 
 [option]
 optional = true

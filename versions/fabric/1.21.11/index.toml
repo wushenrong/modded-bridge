@@ -213,10 +213,6 @@ file = "mods/disconnect-packet-fix.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/distanthorizons.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/durability-tooltip.pw.toml"
 metafile = true
 
@@ -302,10 +298,6 @@ metafile = true
 
 [[files]]
 file = "mods/fix-keyboard-on-linux.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/flashback.pw.toml"
 metafile = true
 
 [[files]]
@@ -410,6 +402,14 @@ metafile = true
 
 [[files]]
 file = "mods/main-menu-credits.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfiggui.pw.toml"
 metafile = true
 
 [[files]]
@@ -630,6 +630,10 @@ metafile = true
 
 [[files]]
 file = "mods/zannaghs-armor-hider.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/zconfig.pw.toml"
 metafile = true
 
 [[files]]
