@@ -1,13 +1,13 @@
 name = "Extreme sound muffler"
-filename = "ExtremeSoundMuffler-4.05_Fabric-26.3.jar"
+filename = "ExtremeSoundMuffler-4.06_Fabric-26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/5IIKsxiL/versions/REw9JB5b/ExtremeSoundMuffler-4.05_Fabric-26.3.jar"
+url = "https://cdn.modrinth.com/data/5IIKsxiL/versions/i9a3Jk7q/ExtremeSoundMuffler-4.06_Fabric-26.3.jar"
 hash-format = "sha512"
-hash = "8178c30f1289f2773eaf8e066b2fb1e7aa3355c242b421ae904d24e53b47ce72928a96dcd0bc6d4b684c60907e78999e9b9a8781056fe5c294cd770de2cd31d5"
+hash = "4c603c0534d889a7730d83c8240ae0aaebb16bda81d0697a29a7a66161e9684feb3e7a7b6c611f6298af2867580466709fa7d81f9f1de09446ace43531adade2"
 
 [update]
 [update.modrinth]
 mod-id = "5IIKsxiL"
-version = "REw9JB5b"
+version = "i9a3Jk7q"

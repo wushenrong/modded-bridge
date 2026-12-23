@@ -1,13 +1,13 @@
 name = "Just Enough Professions (JEP)"
-filename = "JustEnoughProfessions-fabric-26.3-130.0.jar"
+filename = "JustEnoughProfessions-fabric-26.3-13.0.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/kB56GtWA/versions/846p7ETu/JustEnoughProfessions-fabric-26.3-130.0.jar"
+url = "https://cdn.modrinth.com/data/kB56GtWA/versions/MCg7izq6/JustEnoughProfessions-fabric-26.3-13.0.0.jar"
 hash-format = "sha512"
-hash = "b1f2951036cf3c49d553e790be05980d6c937d3615949c76cb4672a1875b4ed8b2a2eab5978552faaf4cb063a5653aa303a4c7bbd14d640ec3364fbd37449049"
+hash = "05a00659cdaad8cbd3efb18d45938143187ae07f828c25cf8b02cd8c758418a7cf8e6e94e94dcfe626a14cdabd730e3c472971059f45cd8ec6a4b4cf2914faf3"
 
 [update]
 [update.modrinth]
 mod-id = "kB56GtWA"
-version = "846p7ETu"
+version = "MCg7izq6"

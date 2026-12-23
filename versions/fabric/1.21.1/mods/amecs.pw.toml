@@ -1,6 +1,7 @@
 name = "Amecs"
 filename = "amecs-bundle-1.6.3+mc1.21.1.jar"
 side = "client"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/rcLriA4v/versions/A4ni2nvH/amecs-bundle-1.6.3%2Bmc1.21.1.jar"

@@ -1,13 +1,13 @@
 name = "Just Enough Resources (JER)"
-filename = "JustEnoughResources-Fabric-26.1.2-1.10.1.40.jar"
+filename = "JustEnoughResources-Fabric-26.1.2-1.10.1.67.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/uEfK2CXF/versions/zEihhocG/JustEnoughResources-Fabric-26.1.2-1.10.1.40.jar"
+url = "https://cdn.modrinth.com/data/uEfK2CXF/versions/ETA4VLuH/JustEnoughResources-Fabric-26.1.2-1.10.1.67.jar"
 hash-format = "sha512"
-hash = "597e90f415a21dcf3951972eb07c66202e0c967eea2e0283cb21c75154557b381d24369486e69ff8478a0b7e6ef056e2c0deedb8a51e80f26bc2049ecef6df2f"
+hash = "4010e79b87fb708fe434699e540ce18e654d7ad94fb5eb1543605393cefffcd917b89286aff2a23ba0dbccada51c09e8e5400d4ee5c325cdc38e4eff527599e2"
 
 [update]
 [update.modrinth]
 mod-id = "uEfK2CXF"
-version = "zEihhocG"
+version = "ETA4VLuH"

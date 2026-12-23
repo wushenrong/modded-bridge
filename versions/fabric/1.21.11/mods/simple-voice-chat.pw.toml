@@ -1,16 +1,16 @@
 name = "Simple Voice Chat"
-filename = "voicechat-fabric-1.21.11-2.6.24.jar"
+filename = "voicechat-fabric-1.21.11-2.6.28.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/9eGKb6K1/versions/MLNG868g/voicechat-fabric-1.21.11-2.6.24.jar"
+url = "https://cdn.modrinth.com/data/9eGKb6K1/versions/uaXPjKjo/voicechat-fabric-1.21.11-2.6.28.jar"
 hash-format = "sha512"
-hash = "ffe87edb4655a287175dbd4286281a4b83e30e47649c40940059e43f75d234ee9539a4e665468f39556761f9959096fa28da57682bca613b7875492404a18467"
+hash = "76b243704e34f9f594dc1cb23f1b58ad5a8dff15c58e09668d6d47cd77c79c67c3095d84dadf2631e8bbda05b7c40fc50f39b27c4c15b84058d13a27c178d260"
 
 [update]
 [update.modrinth]
 mod-id = "9eGKb6K1"
-version = "MLNG868g"
+version = "uaXPjKjo"
 
 [option]
 optional = true

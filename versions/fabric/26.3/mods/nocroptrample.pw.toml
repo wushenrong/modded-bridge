@@ -1,16 +1,16 @@
 name = "No Crop Trample"
-filename = "nocroptrample-fabric-1.6-26.3.jar"
+filename = "nocroptrample-fabric-1.7-26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/5XlZRhM5/versions/K1qbbmjl/nocroptrample-fabric-1.6-26.3.jar"
+url = "https://cdn.modrinth.com/data/5XlZRhM5/versions/vRjzOenH/nocroptrample-fabric-1.7-26.3.jar"
 hash-format = "sha512"
-hash = "42f9e38b2f8b4704ffa0b2edf93ccf6abb9fa9e1da7262dc3458eb7f7ddc857e4f82db0c2a4abf652a6fe5a81710174ad869f86b4b32cbdc60f8265c74c021df"
+hash = "5ea4871339ee94ca96e688ec67062e7f36eb35b66b7de5fb499576099e1fe8957956f92166dfb097789098ebf4a7c87ddd35a56f74f232163bab6f363eadd9fc"
 
 [update]
 [update.modrinth]
 mod-id = "5XlZRhM5"
-version = "K1qbbmjl"
+version = "vRjzOenH"
 
 [option]
 optional = true

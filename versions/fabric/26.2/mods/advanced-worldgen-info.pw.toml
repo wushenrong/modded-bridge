@@ -1,13 +1,13 @@
 name = "Advanced Worldgen Info (AWI)"
-filename = "AdvancedWorldgenInfo-fabric-26.2-1.3.0.jar"
+filename = "AdvancedWorldgenInfo-fabric-26.2-1.4.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Ru0LLQdN/versions/PUfY9EtK/AdvancedWorldgenInfo-fabric-26.2-1.3.0.jar"
+url = "https://cdn.modrinth.com/data/Ru0LLQdN/versions/VYUuO8ac/AdvancedWorldgenInfo-fabric-26.2-1.4.0.jar"
 hash-format = "sha512"
-hash = "f71f1a759b3fda635d3de5a4167b88be77f7b5bd2e250a95791421b49ae200ea387c8b51fa83df412bf22677f75e010dc404e9c4829cf71732ebd56ec459f298"
+hash = "af3b6ff5f28b70023c1ef23ac83957fbfb23ec37d56e031d55aec77449970a113c7c1d34f8dc11a6db023ea78e6b187a866633e6ca653820cc4c1a96dd09b8dc"
 
 [update]
 [update.modrinth]
 mod-id = "Ru0LLQdN"
-version = "PUfY9EtK"
+version = "VYUuO8ac"

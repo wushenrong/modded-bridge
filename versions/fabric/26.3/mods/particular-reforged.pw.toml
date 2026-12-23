@@ -1,16 +1,16 @@
 name = "Particular ✨ Reforged"
-filename = "particular-26.3-Fabric-1.5.7.jar"
+filename = "particular-26.3-Fabric-1.6.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/pYFUU6cq/versions/erj2kjMs/particular-26.3-Fabric-1.5.7.jar"
+url = "https://cdn.modrinth.com/data/pYFUU6cq/versions/s6yABkfj/particular-26.3-Fabric-1.6.3.jar"
 hash-format = "sha512"
-hash = "01b656a45a6c31bd96ff513badd741696cf22860ef51b43d640a5fd6510298469c8cb32df59624fa3abfa04e2e2f5a37667b361f932c11a3648ee56b3904997a"
+hash = "9565f15678f856bbc35f407d53a8c151c8b63c2675127ccbeb9f973e0874e8f0dde6596aec451bb9e4d1291b26fc629db6d00b3043118fe5ce7c107ec6312bc1"
 
 [update]
 [update.modrinth]
 mod-id = "pYFUU6cq"
-version = "erj2kjMs"
+version = "s6yABkfj"
 
 [option]
 optional = true

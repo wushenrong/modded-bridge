@@ -1,15 +1,15 @@
 name = "Modded Bridge"
 author = "Samuel Wu"
-version = "26.4+mc26.1.2"
+version = "26.5+mc26.1.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5e557a21f88c91c092f152e23da6426d875f5baa81f8b542d5703a4ddbe031fc"
+hash = "9a6d8b483c19b81dd01f8ec1607ba22dc823ee4dd73d92fbd310caa00eeab872"
 
 [versions]
-fabric = "0.19.5"
+fabric = "0.20.1"
 minecraft = "26.1.2"
 
 [options]

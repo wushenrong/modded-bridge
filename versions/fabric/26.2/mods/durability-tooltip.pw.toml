@@ -1,13 +1,13 @@
 name = "Durability Tooltip"
-filename = "durabilitytooltip-1.2.0a-fabric-mc26.2.jar"
+filename = "durabilitytooltip-1.3.0-fabric-mc26.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/smUP7V3r/versions/mm3FDVjB/durabilitytooltip-1.2.0a-fabric-mc26.2.jar"
+url = "https://cdn.modrinth.com/data/smUP7V3r/versions/xa3vOfHa/durabilitytooltip-1.3.0-fabric-mc26.2.jar"
 hash-format = "sha512"
-hash = "098ad3a260db6918ef4131ff7608b10926d1bf5857f8d283826708f29b90b6bc80c24626306ba7dede027f646db3fb365bc26a1380b9e74c6e56b4beaa915ff0"
+hash = "8a18941f71f12439a24a77017242d813ddc0ccb235515de7d04b7832e9310c03e9af63c95a8a65efdab22242ccedfc9c5df6b59da507d191e69628ee4e73c21e"
 
 [update]
 [update.modrinth]
 mod-id = "smUP7V3r"
-version = "mm3FDVjB"
+version = "xa3vOfHa"
